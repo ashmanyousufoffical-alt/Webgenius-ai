@@ -1,0 +1,66 @@
+{
+ "package_json": {
+  "name": "my-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+   "dev": "vite",
+   "build": "tsc --noEmit && vite build",
+   "preview": "vite preview"
+  },
+  "dependencies": {
+   "lucide-react": "^0.453.0",
+   "react": "^18.3.1",
+   "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+   "@types/react": "^18.3.11",
+   "@types/react-dom": "^18.3.0",
+   "@vitejs/plugin-react": "^4.3.2",
+   "autoprefixer": "^10.4.20",
+   "postcss": "^8.4.47",
+   "tailwindcss": "^3.4.13",
+   "typescript": "^5.6.2",
+   "vite": "^5.4.8"
+  }
+ },
+ "tsconfig": {
+  "compilerOptions": {
+   "target": "ES2020",
+   "useDefineForClassFields": true,
+   "lib": [
+    "ES2020",
+    "DOM",
+    "DOM.Iterable"
+   ],
+   "module": "ESNext",
+   "skipLibCheck": true,
+   "moduleResolution": "bundler",
+   "allowImportingTsExtensions": true,
+   "resolveJsonModule": true,
+   "isolatedModules": true,
+   "noEmit": true,
+   "jsx": "react-jsx",
+   "strict": true,
+   "noUnusedLocals": true,
+   "noUnusedParameters": true,
+   "noFallthroughCasesInSwitch": true,
+   "baseUrl": ".",
+   "paths": {
+    "@/*": [
+     "src/*"
+    ]
+   }
+  },
+  "include": [
+   "src",
+   "vite.config.ts"
+  ]
+ },
+ "vite_config": "import react from \"@vitejs/plugin-react\";\nimport { fileURLToPath } from \"node:url\";\nimport { defineConfig } from \"vite\";\n\nexport default defineConfig({\n  base: \"./\",\n  plugins: [react()],\n  resolve: { alias: { \"@\": fileURLToPath(new URL(\"./src\", import.meta.url)) } },\n});\n",
+ "tailwind": "/** @type {import('tailwindcss').Config} */\nexport default {\n  content: [\"./index.html\", \"./src/**/*.{ts,tsx}\"],\n  theme: { extend: {} },\n  plugins: [],\n};\n",
+ "postcss": "export default {\n  plugins: { tailwindcss: {}, autoprefixer: {} },\n};\n",
+ "main": "import { StrictMode } from \"react\";\nimport { createRoot } from \"react-dom/client\";\n\nimport App from \"./App\";\nimport \"./index.css\";\n\ncreateRoot(document.getElementById(\"root\")!).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+ "app": "import { useCallback, useEffect, useMemo, useState } from \"react\";\n\nimport { SiteProvider } from \"@/components/site/SiteContext\";\nimport { SiteRenderer } from \"@/components/site/SiteRenderer\";\nimport type { Section, Theme } from \"@/lib/siteSpec\";\n\nimport site from \"./data/site.json\";\n\ninterface SitePageData {\n  title: string;\n  slug: string;\n  sections: Section[];\n}\nconst data = site as unknown as { name: string; theme: Theme; pages: SitePageData[] };\nconst FIRST = data.pages[0].slug;\n\nfunction slugFromUrl(): string {\n  const wanted = new URLSearchParams(window.location.search).get(\"page\");\n  return data.pages.some((p) => p.slug === wanted) ? (wanted as string) : FIRST;\n}\n\nexport default function App() {\n  const [slug, setSlug] = useState(slugFromUrl);\n\n  useEffect(() => {\n    const onPop = () => setSlug(slugFromUrl());\n    window.addEventListener(\"popstate\", onPop);\n    return () => window.removeEventListener(\"popstate\", onPop);\n  }, []);\n\n  const navigate = useCallback((to: string) => {\n    if (!data.pages.some((p) => p.slug === to)) return;\n    window.history.pushState(null, \"\", to === FIRST ? window.location.pathname : `?page=${to}`);\n    setSlug(to);\n    window.scrollTo(0, 0);\n  }, []);\n\n  const page = data.pages.find((p) => p.slug === slug) ?? data.pages[0];\n  const pages = useMemo(() => data.pages.map(({ title, slug: s }) => ({ title, slug: s })), []);\n\n  useEffect(() => {\n    document.title = page.title === data.name ? data.name : `${page.title} | ${data.name}`;\n  }, [page]);\n\n  return (\n    <SiteProvider value={{ preview: false, pages, currentSlug: page.slug, navigate }}>\n      <SiteRenderer sections={page.sections} theme={data.theme} />\n    </SiteProvider>\n  );\n}\n"
+}

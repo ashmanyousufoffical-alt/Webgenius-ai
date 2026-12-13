@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* ---- Generated website styling ------------------------------------------------------
+   Sites are themed through CSS variables (--wg-*) so one renderer serves every project.
+   These classes are also copied into the preview iframe. */
+/* Not in @layer: some class names are built dynamically and must never be purged. */
+.wg-site {
+  background: var(--wg-bg);
+  color: var(--wg-text);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.wg-site h1,
+.wg-site h2,
+.wg-site h3 {
+  line-height: 1.2;
+}
+.wg-primary-bg {
+  background-color: var(--wg-primary);
+  color: #fff;
+}
+.wg-primary-text {
+  color: var(--wg-primary);
+}
+.wg-primary-border {
+  border-color: var(--wg-primary);
+}
+.wg-soft-bg {
+  background-color: color-mix(in srgb, var(--wg-primary) 10%, var(--wg-bg));
+}
+.wg-muted {
+  color: color-mix(in srgb, var(--wg-text) 68%, var(--wg-bg));
+}
+.wg-card {
+  background-color: color-mix(in srgb, var(--wg-text) 4%, var(--wg-bg));
+  border: 1px solid color-mix(in srgb, var(--wg-text) 12%, var(--wg-bg));
+  border-radius: 1rem;
+}
+.wg-divider,
+.wg-divider > * {
+  border-color: color-mix(in srgb, var(--wg-text) 14%, var(--wg-bg));
+}
+.wg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  border-radius: 9999px;
+  padding: 0.7rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.15s;
+}
+.wg-btn:hover {
+  opacity: 0.88;
+}
+.wg-btn-primary {
+  background-color: var(--wg-primary);
+  color: #fff;
+}
+.wg-btn-outline {
+  border: 2px solid var(--wg-primary);
+  color: var(--wg-primary);
+}
+.wg-btn-light {
+  background-color: #fff;
+  color: var(--wg-primary);
+}
+.wg-btn-ghost-light {
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  color: #fff;
+}
+

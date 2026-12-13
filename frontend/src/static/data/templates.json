@@ -1,0 +1,5886 @@
+[
+ {
+  "id": "neon-nexus",
+  "name": "Neon Nexus",
+  "category": "Tech & Startup",
+  "description": "A dark, futuristic landing page with a monospace look for a software product or tech startup.",
+  "business_type": "business",
+  "tags": [
+   "saas",
+   "software",
+   "startup",
+   "dark",
+   "futuristic",
+   "neon"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own prices.",
+   "Describe your real product. Do not claim numbers or customers you cannot back up."
+  ],
+  "theme": {
+   "primary": "#0891b2",
+   "background": "#070b14",
+   "text": "#e6f1ff",
+   "font": "mono"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "your_product",
+       "links": [
+        {
+         "label": "Features",
+         "href": "#features"
+        },
+        {
+         "label": "How it works",
+         "href": "#services"
+        },
+        {
+         "label": "Pricing",
+         "href": "#pricing"
+        },
+        {
+         "label": "FAQ",
+         "href": "#faq"
+        }
+       ],
+       "cta": {
+        "label": "Get started",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Build the future, faster",
+       "subheading": "One sentence about what your product does and who it is for. Keep it concrete.",
+       "cta_primary": {
+        "label": "Get started",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "See how it works",
+        "href": "#services"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": "#0b1220",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Built for speed",
+       "subheading": "Replace these with your real features.",
+       "items": [
+        {
+         "title": "Fast by design",
+         "text": "Explain a real speed benefit.",
+         "icon": "zap"
+        },
+        {
+         "title": "Secure",
+         "text": "Only claim security you provide.",
+         "icon": "shield"
+        },
+        {
+         "title": "Simple",
+         "text": "Easy for anyone to start.",
+         "icon": "sparkles"
+        },
+        {
+         "title": "Always improving",
+         "text": "Describe your update process.",
+         "icon": "star"
+        },
+        {
+         "title": "Made for teams",
+         "text": "Describe collaboration.",
+         "icon": "users"
+        },
+        {
+         "title": "Reliable",
+         "text": "Describe your support.",
+         "icon": "clock"
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "How it works",
+       "subheading": "Three steps from idea to result.",
+       "items": [
+        {
+         "title": "01  Connect",
+         "text": "Describe the first step.",
+         "price": ""
+        },
+        {
+         "title": "02  Configure",
+         "text": "Describe the second step.",
+         "price": ""
+        },
+        {
+         "title": "03  Launch",
+         "text": "Describe the third step.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "a",
+      "style": {
+       "background_color": "#0b1220",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Plans",
+       "subheading": "Add your own prices when you are ready.",
+       "plans": [
+        {
+         "name": "Starter",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        },
+        {
+         "name": "Pro",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": true
+        },
+        {
+         "name": "Team",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "FAQ",
+       "items": [
+        {
+         "question": "Is there a free trial?",
+         "answer": "Say whether you offer one."
+        },
+        {
+         "question": "Can I cancel any time?",
+         "answer": "Add your policy."
+        },
+        {
+         "question": "Where is my data stored?",
+         "answer": "Explain accurately."
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Ready to launch?",
+       "text": "Tell us what you are building.",
+       "button": {
+        "label": "Contact us",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Talk to us",
+       "text": "Questions or a demo request.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "your_product",
+       "text": "© Your Product. All rights reserved.",
+       "links": [
+        {
+         "label": "Features",
+         "href": "#features"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cyber-studio",
+  "name": "Cyber Studio",
+  "category": "Tech & Startup",
+  "description": "Black, magenta and monospace: an edgy site for a game studio, dev shop or digital lab.",
+  "business_type": "agency",
+  "tags": [
+   "games",
+   "studio",
+   "developer",
+   "dark",
+   "futuristic"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Replace the picture placeholders with your own work.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#c026d3",
+   "background": "#09090b",
+   "text": "#fafafa",
+   "font": "mono"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "CYBER//STUDIO",
+       "links": [
+        {
+         "label": "Work",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Services",
+         "href": "#services"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Start a project",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "We make digital things that feel alive",
+       "subheading": "Games, interfaces and experiments. Replace this with your own one-line pitch.",
+       "cta_primary": {
+        "label": "See our work",
+        "href": "#image-gallery"
+       },
+       "cta_secondary": {
+        "label": "Say hello",
+        "href": "#contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "Recent work",
+       "images": [
+        {
+         "alt": "Project 1: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 2: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 3: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 4: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 5: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 6: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 7: add a title and picture",
+         "url": null
+        },
+        {
+         "alt": "Project 8: add a title and picture",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": "#111114",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "What we build",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Interactive",
+         "text": "Games and prototypes.",
+         "price": ""
+        },
+        {
+         "title": "Web",
+         "text": "Sites and web apps.",
+         "price": ""
+        },
+        {
+         "title": "Visuals",
+         "text": "Motion and 3D.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Who we are",
+       "body": "Introduce the team, the tools you love and how you like to work with clients.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Got a wild idea?",
+       "text": "Tell us. We like wild ideas.",
+       "button": {
+        "label": "Start a project",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Contact",
+       "text": "Tell us about your project.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "CYBER//STUDIO",
+       "text": "© Your Studio. All rights reserved.",
+       "links": [
+        {
+         "label": "Work",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ai-labs",
+  "name": "AI Labs",
+  "category": "Tech & Startup",
+  "description": "Deep indigo and violet, centred and calm: for an AI product, research group or data company.",
+  "business_type": "business",
+  "tags": [
+   "ai",
+   "startup",
+   "data",
+   "dark",
+   "modern"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own prices.",
+   "Be specific and honest about what your AI can and cannot do."
+  ],
+  "theme": {
+   "primary": "#7c3aed",
+   "background": "#0b1020",
+   "text": "#e2e8f0",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your AI Lab",
+       "links": [
+        {
+         "label": "Product",
+         "href": "#features"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Pricing",
+         "href": "#pricing"
+        },
+        {
+         "label": "FAQ",
+         "href": "#faq"
+        }
+       ],
+       "cta": {
+        "label": "Request access",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Intelligence that works for you",
+       "subheading": "Explain in plain words what your AI does and the problem it solves.",
+       "cta_primary": {
+        "label": "Request access",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "Learn more",
+        "href": "#features"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "c",
+      "style": {
+       "background_color": "#101733",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "What it does",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Understands context",
+         "text": "Describe a real capability.",
+         "icon": "sparkles"
+        },
+        {
+         "title": "Fits your tools",
+         "text": "Describe integrations.",
+         "icon": "zap"
+        },
+        {
+         "title": "Private by design",
+         "text": "Describe your data handling.",
+         "icon": "shield"
+        },
+        {
+         "title": "Human in control",
+         "text": "Describe oversight.",
+         "icon": "users"
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Our approach",
+       "body": "Share your mission, your team's background and how you test your systems.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "c",
+      "style": {
+       "background_color": "#101733",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Access",
+       "subheading": "Tell visitors how to get started.",
+       "plans": [
+        {
+         "name": "Individual",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        },
+        {
+         "name": "Organisation",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": true
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "How accurate is it?",
+         "answer": "Be honest and specific."
+        },
+        {
+         "question": "Who can see my data?",
+         "answer": "Explain your policy."
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "See it for yourself",
+       "text": "Request a walkthrough.",
+       "button": {
+        "label": "Request access",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Get in touch",
+       "text": "We reply to every message.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your AI Lab",
+       "text": "© Your AI Lab. All rights reserved.",
+       "links": [
+        {
+         "label": "Product",
+         "href": "#features"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "orbit-app",
+  "name": "Orbit App",
+  "category": "Tech & Startup",
+  "description": "A bright, friendly landing page for a mobile or web app, with a place for screenshots.",
+  "business_type": "business",
+  "tags": [
+   "app",
+   "mobile",
+   "product",
+   "light",
+   "modern"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Add real screenshots as image links, and only list features your app has.",
+   "Pricing shows 'Contact us' until you enter your own prices."
+  ],
+  "theme": {
+   "primary": "#4f46e5",
+   "background": "#ffffff",
+   "text": "#0f172a",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "YourApp",
+       "links": [
+        {
+         "label": "Features",
+         "href": "#features"
+        },
+        {
+         "label": "Screens",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Pricing",
+         "href": "#pricing"
+        },
+        {
+         "label": "FAQ",
+         "href": "#faq"
+        }
+       ],
+       "cta": {
+        "label": "Download",
+        "href": "#cta"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Your day, simplified",
+       "subheading": "One sentence about what your app helps people do.",
+       "cta_primary": {
+        "label": "Get the app",
+        "href": "#cta"
+       },
+       "cta_secondary": {
+        "label": "See features",
+        "href": "#features"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Everything you need",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Easy to start",
+         "text": "Describe onboarding.",
+         "icon": "zap"
+        },
+        {
+         "title": "Works offline",
+         "text": "Only if true.",
+         "icon": "shield"
+        },
+        {
+         "title": "Syncs everywhere",
+         "text": "Only if true.",
+         "icon": "sparkles"
+        },
+        {
+         "title": "Made with care",
+         "text": "Describe your design approach.",
+         "icon": "heart"
+        }
+       ]
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "b",
+      "style": {
+       "background_color": "#eef2ff",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "Inside the app",
+       "images": [
+        {
+         "alt": "Screenshot 1: add an image",
+         "url": null
+        },
+        {
+         "alt": "Screenshot 2: add an image",
+         "url": null
+        },
+        {
+         "alt": "Screenshot 3: add an image",
+         "url": null
+        },
+        {
+         "alt": "Screenshot 4: add an image",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Pricing",
+       "subheading": "Add your plans.",
+       "plans": [
+        {
+         "name": "Free plan",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        },
+        {
+         "name": "Plus",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": true
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "Which devices are supported?",
+         "answer": "List them."
+        },
+        {
+         "question": "How do I get help?",
+         "answer": "Add your support details."
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Try it today",
+       "text": "Replace with a link to your store page.",
+       "button": {
+        "label": "Get the app",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Contact support",
+       "text": "",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "YourApp",
+       "text": "© Your App. All rights reserved.",
+       "links": [
+        {
+         "label": "Features",
+         "href": "#features"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "minimal-mono",
+  "name": "Minimal Mono",
+  "category": "Creative",
+  "description": "Stark black and white, monospace type, lots of space. For people who like it quiet and sharp.",
+  "business_type": "portfolio",
+  "tags": [
+   "minimal",
+   "brutalist",
+   "black and white",
+   "designer"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Replace the picture placeholders with your work."
+  ],
+  "theme": {
+   "primary": "#111111",
+   "background": "#ffffff",
+   "text": "#111111",
+   "font": "mono"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "your.name",
+       "links": [
+        {
+         "label": "work",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "about",
+         "href": "#about"
+        },
+        {
+         "label": "contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": null
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Designer. Maker. Problem solver.",
+       "subheading": "A short, honest line about what you do.",
+       "cta_primary": {
+        "label": "View work",
+        "href": "#image-gallery"
+       },
+       "cta_secondary": null,
+       "image_url": null
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "Work",
+       "images": [
+        {
+         "alt": "Project 1",
+         "url": null
+        },
+        {
+         "alt": "Project 2",
+         "url": null
+        },
+        {
+         "alt": "Project 3",
+         "url": null
+        },
+        {
+         "alt": "Project 4",
+         "url": null
+        },
+        {
+         "alt": "Project 5",
+         "url": null
+        },
+        {
+         "alt": "Project 6",
+         "url": null
+        },
+        {
+         "alt": "Project 7",
+         "url": null
+        },
+        {
+         "alt": "Project 8",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "About",
+       "body": "Write a few plain sentences about yourself and the work you like doing.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Services",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Identity",
+         "text": "Logos and systems.",
+         "price": ""
+        },
+        {
+         "title": "Web",
+         "text": "Simple, fast sites.",
+         "price": ""
+        },
+        {
+         "title": "Print",
+         "text": "Posters and books.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Contact",
+       "text": "Say hello.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "your.name",
+       "text": "© Your Name",
+       "links": [
+        {
+         "label": "work",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "editorial-serif",
+  "name": "Editorial",
+  "category": "Creative",
+  "description": "A refined, magazine-style site with serif type for a writer, blogger or publication.",
+  "business_type": "blog",
+  "tags": [
+   "blog",
+   "writer",
+   "magazine",
+   "serif",
+   "elegant"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "The post list is a layout only: you add each post's title and summary by hand."
+  ],
+  "theme": {
+   "primary": "#9a3412",
+   "background": "#faf7f2",
+   "text": "#1c1917",
+   "font": "serif"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "The Journal",
+       "links": [
+        {
+         "label": "Latest",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Topics",
+         "href": "#services"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": null
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Thoughtful writing on things that matter",
+       "subheading": "A short line about what you write and who it is for.",
+       "cta_primary": {
+        "label": "Read the latest",
+        "href": "#product-gallery"
+       },
+       "cta_secondary": null,
+       "image_url": null
+      }
+     },
+     {
+      "id": "product-gallery",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "product_gallery",
+      "content": {
+       "heading": "Latest posts",
+       "subheading": "Add your own titles and summaries.",
+       "items": [
+        {
+         "name": "Post title 1",
+         "description": "A one or two line summary of the post.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Post title 2",
+         "description": "A one or two line summary of the post.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Post title 3",
+         "description": "A one or two line summary of the post.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Post title 4",
+         "description": "A one or two line summary of the post.",
+         "price": "",
+         "image_url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Topics",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Topic one",
+         "text": "What you cover here.",
+         "price": ""
+        },
+        {
+         "title": "Topic two",
+         "text": "What you cover here.",
+         "price": ""
+        },
+        {
+         "title": "Topic three",
+         "text": "What you cover here.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "About the author",
+       "body": "Introduce yourself and why you write.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Write to me",
+       "text": "Pitches, questions and kind words are welcome.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "The Journal",
+       "text": "© The Journal. All rights reserved.",
+       "links": [
+        {
+         "label": "Latest",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastel-pop",
+  "name": "Pastel Pop",
+  "category": "Shop",
+  "description": "Soft pinks and rounded type: playful and friendly, for a boutique, kids' brand or gift shop.",
+  "business_type": "ecommerce",
+  "tags": [
+   "boutique",
+   "gifts",
+   "kids",
+   "pastel",
+   "playful"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "This is a catalogue, not a checkout: customers contact you to order.",
+   "Add your real products, prices and pictures."
+  ],
+  "theme": {
+   "primary": "#e11d48",
+   "background": "#fff1f2",
+   "text": "#4c0519",
+   "font": "rounded"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Boutique",
+       "links": [
+        {
+         "label": "Shop",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Why us",
+         "href": "#features"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Order",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Little things that make people smile",
+       "subheading": "Tell shoppers what you sell and what makes it special.",
+       "cta_primary": {
+        "label": "Shop now",
+        "href": "#product-gallery"
+       },
+       "cta_secondary": {
+        "label": "How to order",
+        "href": "#contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "product-gallery",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "product_gallery",
+      "content": {
+       "heading": "Favourites",
+       "subheading": "Add your own products.",
+       "items": [
+        {
+         "name": "Product 1",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 2",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 3",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 4",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 5",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 6",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Why you'll love us",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Handpicked",
+         "text": "Chosen with care.",
+         "icon": "heart"
+        },
+        {
+         "title": "Gift ready",
+         "text": "Describe wrapping.",
+         "icon": "sparkles"
+        },
+        {
+         "title": "Quick delivery",
+         "text": "Add your delivery details.",
+         "icon": "truck"
+        }
+       ]
+      }
+     },
+     {
+      "id": "testimonials",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "testimonials",
+      "content": {
+       "heading": "Happy customers",
+       "items": [
+        {
+         "quote": "Add a real customer quote here.",
+         "author": "Customer name",
+         "role": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Something special in mind?",
+       "text": "Message us and we'll help you choose.",
+       "button": {
+        "label": "Message us",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Say hello",
+       "text": "",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Boutique",
+       "text": "© Your Boutique. All rights reserved.",
+       "links": [
+        {
+         "label": "Shop",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gym-pulse",
+  "name": "Gym Pulse",
+  "category": "Health & Fitness",
+  "description": "Black and bold orange with big type: high energy for a gym, trainer or sports club.",
+  "business_type": "business",
+  "tags": [
+   "gym",
+   "fitness",
+   "trainer",
+   "sports",
+   "bold",
+   "dark"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own prices.",
+   "Add your real class times, trainers and any health or safety information."
+  ],
+  "theme": {
+   "primary": "#c2410c",
+   "background": "#0a0a0a",
+   "text": "#fafafa",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "YOUR GYM",
+       "links": [
+        {
+         "label": "Classes",
+         "href": "#services"
+        },
+        {
+         "label": "Why us",
+         "href": "#features"
+        },
+        {
+         "label": "Join",
+         "href": "#pricing"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Join now",
+        "href": "#pricing"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Train harder. Feel stronger.",
+       "subheading": "A short, motivating line about your gym and who it is for.",
+       "cta_primary": {
+        "label": "Join now",
+        "href": "#pricing"
+       },
+       "cta_secondary": {
+        "label": "See classes",
+        "href": "#services"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Why train here",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Expert coaches",
+         "text": "Describe real qualifications.",
+         "icon": "award"
+        },
+        {
+         "title": "All levels",
+         "text": "Beginners welcome.",
+         "icon": "users"
+        },
+        {
+         "title": "Open early",
+         "text": "Add your real hours.",
+         "icon": "clock"
+        },
+        {
+         "title": "Great energy",
+         "text": "Describe the atmosphere.",
+         "icon": "zap"
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": "#141414",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Classes",
+       "subheading": "Add your timetable.",
+       "items": [
+        {
+         "title": "Strength",
+         "text": "Build power safely.",
+         "price": ""
+        },
+        {
+         "title": "Cardio",
+         "text": "Get your heart rate up.",
+         "price": ""
+        },
+        {
+         "title": "Mobility",
+         "text": "Move better every day.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Membership",
+       "subheading": "Add your own prices.",
+       "plans": [
+        {
+         "name": "Day pass",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        },
+        {
+         "name": "Monthly",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": true
+        },
+        {
+         "name": "Annual",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "Do I need experience?",
+         "answer": "Say who classes are for."
+        },
+        {
+         "question": "Can I try a class?",
+         "answer": "Add your trial policy."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Find us",
+       "text": "Drop in or send a message.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "YOUR GYM",
+       "text": "© Your Gym. All rights reserved.",
+       "links": [
+        {
+         "label": "Classes",
+         "href": "#services"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "luxe-salon",
+  "name": "Luxe Salon",
+  "category": "Beauty & Wellness",
+  "description": "Dark, warm and elegant with serif type: for a salon, spa, barber or beauty studio.",
+  "business_type": "business",
+  "tags": [
+   "salon",
+   "spa",
+   "beauty",
+   "luxury",
+   "dark",
+   "elegant"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Add your real treatments, prices and booking steps.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#a16207",
+   "background": "#1c1917",
+   "text": "#f5f5f4",
+   "font": "serif"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Salon",
+       "links": [
+        {
+         "label": "Treatments",
+         "href": "#services"
+        },
+        {
+         "label": "Gallery",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Visit",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Book",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Time for you",
+       "subheading": "A calm, welcoming space to look and feel your best.",
+       "cta_primary": {
+        "label": "Book a visit",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "Our treatments",
+        "href": "#services"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Treatments",
+       "subheading": "Add your own treatments and prices.",
+       "items": [
+        {
+         "title": "Treatment one",
+         "text": "A short description.",
+         "price": ""
+        },
+        {
+         "title": "Treatment two",
+         "text": "A short description.",
+         "price": ""
+        },
+        {
+         "title": "Treatment three",
+         "text": "A short description.",
+         "price": ""
+        },
+        {
+         "title": "Treatment four",
+         "text": "A short description.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "a",
+      "style": {
+       "background_color": "#292524",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "The space",
+       "images": [
+        {
+         "alt": "Add a photo 1",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 2",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 3",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 4",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 5",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 6",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "testimonials",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "testimonials",
+      "content": {
+       "heading": "Kind words",
+       "items": [
+        {
+         "quote": "Add a real client quote here.",
+         "author": "Client name",
+         "role": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Book your visit",
+       "text": "Appointments are recommended.",
+       "button": {
+        "label": "Book now",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Visit us",
+       "text": "Add your opening hours.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Salon",
+       "text": "© Your Salon. All rights reserved.",
+       "links": [
+        {
+         "label": "Treatments",
+         "href": "#services"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "skyline-homes",
+  "name": "Skyline Homes",
+  "category": "Property",
+  "description": "Confident navy and clean layout for an estate agent, builder or property manager.",
+  "business_type": "business",
+  "tags": [
+   "real estate",
+   "property",
+   "agent",
+   "homes"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Add your real listings with accurate details and prices.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#1e3a8a",
+   "background": "#f8fafc",
+   "text": "#0f172a",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Realty",
+       "links": [
+        {
+         "label": "Listings",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Services",
+         "href": "#services"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Enquire",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Find the place that feels like home",
+       "subheading": "Say where you work and who you help: buyers, sellers or renters.",
+       "cta_primary": {
+        "label": "View listings",
+        "href": "#product-gallery"
+       },
+       "cta_secondary": {
+        "label": "Talk to an agent",
+        "href": "#contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "product-gallery",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "product_gallery",
+      "content": {
+       "heading": "Featured properties",
+       "subheading": "Add your own listings.",
+       "items": [
+        {
+         "name": "Property 1",
+         "description": "Location, size and key details.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Property 2",
+         "description": "Location, size and key details.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Property 3",
+         "description": "Location, size and key details.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Property 4",
+         "description": "Location, size and key details.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Property 5",
+         "description": "Location, size and key details.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Property 6",
+         "description": "Location, size and key details.",
+         "price": "",
+         "image_url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "How we help",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Buying",
+         "text": "Guidance from search to keys.",
+         "price": ""
+        },
+        {
+         "title": "Selling",
+         "text": "Present and price your home.",
+         "price": ""
+        },
+        {
+         "title": "Renting",
+         "text": "Find or manage a rental.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Local knowledge you can trust",
+       "body": "Introduce your agency, your area and your experience.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "How do I book a viewing?",
+         "answer": "Explain the steps."
+        },
+        {
+         "question": "What areas do you cover?",
+         "answer": "List your areas."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Make an enquiry",
+       "text": "Tell us what you are looking for.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Realty",
+       "text": "© Your Realty. All rights reserved.",
+       "links": [
+        {
+         "label": "Listings",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "summit-event",
+  "name": "Summit",
+  "category": "Events",
+  "description": "A vivid dark landing page for a conference, meetup, workshop or launch event.",
+  "business_type": "other",
+  "tags": [
+   "event",
+   "conference",
+   "meetup",
+   "dark",
+   "tickets"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own prices.",
+   "Add your real date, venue, speakers and schedule. Nothing here is a real event."
+  ],
+  "theme": {
+   "primary": "#db2777",
+   "background": "#14102e",
+   "text": "#ede9fe",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Event",
+       "links": [
+        {
+         "label": "About",
+         "href": "#features"
+        },
+        {
+         "label": "Schedule",
+         "href": "#services"
+        },
+        {
+         "label": "Tickets",
+         "href": "#pricing"
+        },
+        {
+         "label": "FAQ",
+         "href": "#faq"
+        }
+       ],
+       "cta": {
+        "label": "Get tickets",
+        "href": "#pricing"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "One day. Big ideas.",
+       "subheading": "Add your event's date, place and what people will take away.",
+       "cta_primary": {
+        "label": "Get tickets",
+        "href": "#pricing"
+       },
+       "cta_secondary": {
+        "label": "See the schedule",
+        "href": "#services"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": "#1b1640",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "What to expect",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Great speakers",
+         "text": "Introduce your speakers.",
+         "icon": "star"
+        },
+        {
+         "title": "Hands-on",
+         "text": "Describe workshops.",
+         "icon": "zap"
+        },
+        {
+         "title": "Meet people",
+         "text": "Describe networking.",
+         "icon": "users"
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Schedule",
+       "subheading": "Add your real timetable.",
+       "items": [
+        {
+         "title": "Opening",
+         "text": "Welcome and introduction.",
+         "price": ""
+        },
+        {
+         "title": "Talk one",
+         "text": "Speaker and topic.",
+         "price": ""
+        },
+        {
+         "title": "Workshop",
+         "text": "What attendees will do.",
+         "price": ""
+        },
+        {
+         "title": "Closing",
+         "text": "Wrap-up and thanks.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "a",
+      "style": {
+       "background_color": "#1b1640",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Tickets",
+       "subheading": "Add your ticket types and prices.",
+       "plans": [
+        {
+         "name": "Standard",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        },
+        {
+         "name": "Supporter",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": true
+        },
+        {
+         "name": "Group",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "#contact",
+         "highlighted": false
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Good to know",
+       "items": [
+        {
+         "question": "Where is it?",
+         "answer": "Add the venue and directions."
+        },
+        {
+         "question": "Is food provided?",
+         "answer": "Add catering details."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Questions?",
+       "text": "We're happy to help.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Event",
+       "text": "© Your Event. All rights reserved.",
+       "links": [
+        {
+         "label": "Tickets",
+         "href": "#pricing"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hope-community",
+  "name": "Hope Community",
+  "category": "Community",
+  "description": "A warm, trustworthy site for a charity, school, mosque, club or community group.",
+  "business_type": "other",
+  "tags": [
+   "nonprofit",
+   "charity",
+   "community",
+   "volunteer"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Add your real mission, programmes and, if you accept donations, how people can give.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#15803d",
+   "background": "#f0fdf4",
+   "text": "#052e16",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Organisation",
+       "links": [
+        {
+         "label": "Our work",
+         "href": "#features"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Get involved",
+         "href": "#cta"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Get involved",
+        "href": "#cta"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Together, we make a difference",
+       "subheading": "Describe your mission in one clear sentence.",
+       "cta_primary": {
+        "label": "Get involved",
+        "href": "#cta"
+       },
+       "cta_secondary": {
+        "label": "Our work",
+        "href": "#features"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "What we do",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Programme one",
+         "text": "Describe who it helps.",
+         "icon": "heart"
+        },
+        {
+         "title": "Programme two",
+         "text": "Describe who it helps.",
+         "icon": "users"
+        },
+        {
+         "title": "Programme three",
+         "text": "Describe who it helps.",
+         "icon": "leaf"
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Our story",
+       "body": "Explain why you started, who is involved and what you hope to change.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "In our community",
+       "images": [
+        {
+         "alt": "Add a photo 1",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 2",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 3",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 4",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 5",
+         "url": null
+        },
+        {
+         "alt": "Add a photo 6",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Join us",
+       "text": "Volunteer, donate or spread the word. Replace with how people can help.",
+       "button": {
+        "label": "Contact us",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "How can I volunteer?",
+         "answer": "Explain how."
+        },
+        {
+         "question": "Where does support go?",
+         "answer": "Be transparent and accurate."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Get in touch",
+       "text": "We'd love to hear from you.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Organisation",
+       "text": "© Your Organisation. All rights reserved.",
+       "links": [
+        {
+         "label": "Our work",
+         "href": "#features"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lens-studio",
+  "name": "Lens Studio",
+  "category": "Creative",
+  "description": "A moody, picture-first site for a photographer or videographer.",
+  "business_type": "portfolio",
+  "tags": [
+   "photography",
+   "video",
+   "gallery",
+   "dark",
+   "visual"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Replace the picture placeholders with your own photos (image links for now).",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#be123c",
+   "background": "#0c0a09",
+   "text": "#e7e5e4",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "YOUR LENS",
+       "links": [
+        {
+         "label": "Gallery",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Packages",
+         "href": "#services"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Book a shoot",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Moments, framed",
+       "subheading": "Say what you shoot: weddings, portraits, events or products.",
+       "cta_primary": {
+        "label": "View gallery",
+        "href": "#image-gallery"
+       },
+       "cta_secondary": {
+        "label": "Book a shoot",
+        "href": "#contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "Gallery",
+       "images": [
+        {
+         "alt": "Photo 1: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 2: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 3: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 4: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 5: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 6: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 7: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 8: add your image",
+         "url": null
+        },
+        {
+         "alt": "Photo 9: add your image",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": "#151210",
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Packages",
+       "subheading": "Describe what you offer.",
+       "items": [
+        {
+         "title": "Portrait session",
+         "text": "Describe it.",
+         "price": ""
+        },
+        {
+         "title": "Event coverage",
+         "text": "Describe it.",
+         "price": ""
+        },
+        {
+         "title": "Commercial",
+         "text": "Describe it.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Behind the lens",
+       "body": "A few lines about your style, experience and what clients can expect.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Book a shoot",
+       "text": "Tell me about your idea.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "YOUR LENS",
+       "text": "© Your Name. All rights reserved.",
+       "links": [
+        {
+         "label": "Gallery",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cozy-table",
+  "name": "Cozy Table",
+  "category": "Food & Drink",
+  "description": "A warm two-page site for a restaurant or cafe: a welcoming home page and a menu page.",
+  "business_type": "restaurant",
+  "tags": [
+   "restaurant",
+   "cafe",
+   "menu",
+   "multi-page"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Add your real dishes and prices on the Menu page.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#b45309",
+   "background": "#fffbf5",
+   "text": "#292524",
+   "font": "serif"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Restaurant",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Menu",
+         "href": "page:menu"
+        },
+        {
+         "label": "Visit us",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Book a table",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Good food, shared together",
+       "subheading": "Seasonal dishes made from fresh ingredients, served in a relaxed and friendly room.",
+       "cta_primary": {
+        "label": "See the menu",
+        "href": "page:menu"
+       },
+       "cta_secondary": {
+        "label": "Find us",
+        "href": "#contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "about",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Our story",
+       "body": "Tell guests how your restaurant began and what you care about.\n\nMention where your ingredients come from and what makes a visit to your table special.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Why guests come back",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Fresh ingredients",
+         "text": "Cooked from scratch every day.",
+         "icon": "leaf"
+        },
+        {
+         "title": "Warm welcome",
+         "text": "Friendly service for every guest.",
+         "icon": "heart"
+        },
+        {
+         "title": "Open late",
+         "text": "Add your real opening hours here.",
+         "icon": "clock"
+        },
+        {
+         "title": "Groups welcome",
+         "text": "Space for families and celebrations.",
+         "icon": "users"
+        }
+       ]
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "A taste of the room",
+       "images": [
+        {
+         "alt": "Add a photo of your dining room",
+         "url": null
+        },
+        {
+         "alt": "Add a photo of a signature dish",
+         "url": null
+        },
+        {
+         "alt": "Add a photo of your team",
+         "url": null
+        },
+        {
+         "alt": "Add a photo of your kitchen",
+         "url": null
+        },
+        {
+         "alt": "Add a photo of a dessert",
+         "url": null
+        },
+        {
+         "alt": "Add a photo of the entrance",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Hungry yet?",
+       "text": "Reserve a table or just walk in.",
+       "button": {
+        "label": "Book a table",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Visit us",
+       "text": "Add your opening hours and how to book.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Restaurant",
+       "text": "© Your Restaurant. All rights reserved.",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Menu",
+         "href": "page:menu"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Menu",
+    "slug": "menu",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Restaurant",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Menu",
+         "href": "page:menu"
+        },
+        {
+         "label": "Visit us",
+         "href": "page:home"
+        }
+       ],
+       "cta": {
+        "label": "Book a table",
+        "href": "page:home"
+       }
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Starters",
+       "subheading": "Add your own dishes and prices.",
+       "items": [
+        {
+         "title": "Starter one",
+         "text": "A short description of the dish.",
+         "price": ""
+        },
+        {
+         "title": "Starter two",
+         "text": "A short description of the dish.",
+         "price": ""
+        },
+        {
+         "title": "Starter three",
+         "text": "A short description of the dish.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "services-2",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Main courses",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Main one",
+         "text": "A short description of the dish.",
+         "price": ""
+        },
+        {
+         "title": "Main two",
+         "text": "A short description of the dish.",
+         "price": ""
+        },
+        {
+         "title": "Main three",
+         "text": "A short description of the dish.",
+         "price": ""
+        },
+        {
+         "title": "Main four",
+         "text": "A short description of the dish.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "services-3",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Desserts and drinks",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Dessert one",
+         "text": "A short description.",
+         "price": ""
+        },
+        {
+         "title": "Drink one",
+         "text": "A short description.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Good to know",
+       "items": [
+        {
+         "question": "Do you take reservations?",
+         "answer": "Add your booking policy here."
+        },
+        {
+         "question": "Do you cater for allergies?",
+         "answer": "Add your allergy information here, and check it is accurate."
+        }
+       ]
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Restaurant",
+       "text": "© Your Restaurant. All rights reserved.",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Menu",
+         "href": "page:menu"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fresh-bake",
+  "name": "Fresh Bake",
+  "category": "Food & Drink",
+  "description": "A soft, friendly one-page site for a bakery, patisserie or home baker.",
+  "business_type": "bakery",
+  "tags": [
+   "bakery",
+   "cakes",
+   "one page"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Add your real products, prices and order instructions.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#c2410c",
+   "background": "#fff7ed",
+   "text": "#431407",
+   "font": "rounded"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Bakery",
+       "links": [
+        {
+         "label": "Treats",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Questions",
+         "href": "#faq"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Order",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Baked fresh, made with love",
+       "subheading": "Breads, cakes and pastries made in small batches, every single day.",
+       "cta_primary": {
+        "label": "Order now",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "See our treats",
+        "href": "#product-gallery"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "product-gallery",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "product_gallery",
+      "content": {
+       "heading": "Today's treats",
+       "subheading": "Add your own products here.",
+       "items": [
+        {
+         "name": "Sourdough loaf",
+         "description": "Slow-fermented and crusty.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Butter croissant",
+         "description": "Flaky and golden.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Celebration cake",
+         "description": "Made to order for your occasion.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Cookies",
+         "description": "Soft in the middle.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Cupcakes",
+         "description": "Boxes of six or twelve.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Seasonal special",
+         "description": "Changes with the season.",
+         "price": "",
+         "image_url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "From our oven to your table",
+       "body": "Tell your customers who bakes, what you use and why it tastes better.\n\nMention if you take custom orders and how much notice you need.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "What makes us different",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Small batches",
+         "text": "Baked fresh each morning.",
+         "icon": "sparkles"
+        },
+        {
+         "title": "Real ingredients",
+         "text": "Butter, flour and nothing artificial.",
+         "icon": "leaf"
+        },
+        {
+         "title": "Made to order",
+         "text": "Custom cakes for any occasion.",
+         "icon": "heart"
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "How do I place an order?",
+         "answer": "Explain how customers can order."
+        },
+        {
+         "question": "Do you deliver?",
+         "answer": "Add your delivery areas and fees."
+        },
+        {
+         "question": "How much notice do you need for a cake?",
+         "answer": "Add your lead time."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Place an order",
+       "text": "Tell us what you would like and when.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Bakery",
+       "text": "© Your Bakery. All rights reserved.",
+       "links": [
+        {
+         "label": "Treats",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "studio-folio",
+  "name": "Studio Folio",
+  "category": "Creative",
+  "description": "A bold dark portfolio for a designer, photographer or developer to show their work.",
+  "business_type": "portfolio",
+  "tags": [
+   "portfolio",
+   "designer",
+   "freelancer",
+   "dark"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Replace the picture placeholders with your own work (image links for now; uploads come later).",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#38bdf8",
+   "background": "#0f172a",
+   "text": "#e2e8f0",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Name",
+       "links": [
+        {
+         "label": "Work",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Services",
+         "href": "#services"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Hire me",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "I design things people enjoy using",
+       "subheading": "Freelance designer helping small businesses look professional online. Replace this with a sentence about you.",
+       "cta_primary": {
+        "label": "See my work",
+        "href": "#image-gallery"
+       },
+       "cta_secondary": {
+        "label": "Get in touch",
+        "href": "#contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "image-gallery",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "image_gallery",
+      "content": {
+       "heading": "Selected work",
+       "images": [
+        {
+         "alt": "Project 1 – add a title and a picture",
+         "url": null
+        },
+        {
+         "alt": "Project 2 – add a title and a picture",
+         "url": null
+        },
+        {
+         "alt": "Project 3 – add a title and a picture",
+         "url": null
+        },
+        {
+         "alt": "Project 4 – add a title and a picture",
+         "url": null
+        },
+        {
+         "alt": "Project 5 – add a title and a picture",
+         "url": null
+        },
+        {
+         "alt": "Project 6 – add a title and a picture",
+         "url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "What I do",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Branding",
+         "text": "Logos and visual identity.",
+         "price": ""
+        },
+        {
+         "title": "Web design",
+         "text": "Clean, fast, mobile-friendly websites.",
+         "price": ""
+        },
+        {
+         "title": "Social media",
+         "text": "Graphics that stand out in the feed.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "About me",
+       "body": "Write a few honest lines about your background, the tools you use and the kind of clients you enjoy working with.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "testimonials",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "testimonials",
+      "content": {
+       "heading": "Kind words",
+       "items": [
+        {
+         "quote": "Add a real quote from a client here.",
+         "author": "Client name",
+         "role": "Their role"
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Have a project in mind?",
+       "text": "Tell me about it and I will reply soon.",
+       "button": {
+        "label": "Start a conversation",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Let's talk",
+       "text": "Use the details below.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Name",
+       "text": "© Your Name. All rights reserved.",
+       "links": [
+        {
+         "label": "Work",
+         "href": "#image-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bright-agency",
+  "name": "Bright Agency",
+  "category": "Creative",
+  "description": "A clean three-page site for an agency or small team: home, services and contact.",
+  "business_type": "agency",
+  "tags": [
+   "agency",
+   "team",
+   "services",
+   "multi-page"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own prices.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#4f46e5",
+   "background": "#ffffff",
+   "text": "#0f172a",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Agency",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Services",
+         "href": "page:services"
+        },
+        {
+         "label": "Contact",
+         "href": "page:contact"
+        }
+       ],
+       "cta": {
+        "label": "Get a quote",
+        "href": "page:contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "We help brands grow online",
+       "subheading": "Strategy, design and development from one friendly team.",
+       "cta_primary": {
+        "label": "Our services",
+        "href": "page:services"
+       },
+       "cta_secondary": {
+        "label": "Talk to us",
+        "href": "page:contact"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "How we work",
+       "subheading": "A simple process with no surprises.",
+       "items": [
+        {
+         "title": "Listen",
+         "text": "We learn about your goals first.",
+         "icon": "users"
+        },
+        {
+         "title": "Plan",
+         "text": "A clear plan with timelines.",
+         "icon": "clock"
+        },
+        {
+         "title": "Build",
+         "text": "Design and development, step by step.",
+         "icon": "zap"
+        },
+        {
+         "title": "Support",
+         "text": "We stay with you after launch.",
+         "icon": "shield"
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "A small team with big ideas",
+       "body": "Introduce your team, your experience and what you believe in.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "testimonials",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "testimonials",
+      "content": {
+       "heading": "What clients say",
+       "items": [
+        {
+         "quote": "Add a real client quote here.",
+         "author": "Client name",
+         "role": "Company"
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Ready to start?",
+       "text": "Tell us about your project.",
+       "button": {
+        "label": "Contact us",
+        "href": "page:contact"
+       }
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Agency",
+       "text": "© Your Agency. All rights reserved.",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Services",
+         "href": "page:services"
+        },
+        {
+         "label": "Contact",
+         "href": "page:contact"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Services",
+    "slug": "services",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Agency",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Services",
+         "href": "page:services"
+        },
+        {
+         "label": "Contact",
+         "href": "page:contact"
+        }
+       ],
+       "cta": {
+        "label": "Get a quote",
+        "href": "page:contact"
+       }
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "What we offer",
+       "subheading": "Pick one service or combine several.",
+       "items": [
+        {
+         "title": "Brand identity",
+         "text": "Logo, colours and guidelines.",
+         "price": ""
+        },
+        {
+         "title": "Website design",
+         "text": "Modern, responsive websites.",
+         "price": ""
+        },
+        {
+         "title": "Development",
+         "text": "Fast, reliable builds.",
+         "price": ""
+        },
+        {
+         "title": "Marketing",
+         "text": "Content and campaigns.",
+         "price": ""
+        },
+        {
+         "title": "Photography",
+         "text": "Product and team photos.",
+         "price": ""
+        },
+        {
+         "title": "Support",
+         "text": "Ongoing updates and care.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Packages",
+       "subheading": "Add your own prices when you are ready.",
+       "plans": [
+        {
+         "name": "Starter",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "page:contact",
+         "highlighted": false
+        },
+        {
+         "name": "Growth",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "page:contact",
+         "highlighted": true
+        },
+        {
+         "name": "Custom",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Get in touch",
+         "cta_href": "page:contact",
+         "highlighted": false
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions",
+       "items": [
+        {
+         "question": "How long does a project take?",
+         "answer": "Add your typical timeline."
+        },
+        {
+         "question": "Do you work with small businesses?",
+         "answer": "Say who you like to work with."
+        }
+       ]
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Agency",
+       "text": "© Your Agency. All rights reserved.",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Services",
+         "href": "page:services"
+        },
+        {
+         "label": "Contact",
+         "href": "page:contact"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Contact",
+    "slug": "contact",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Agency",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Services",
+         "href": "page:services"
+        },
+        {
+         "label": "Contact",
+         "href": "page:contact"
+        }
+       ],
+       "cta": null
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Let's work together",
+       "text": "Tell us a little about your project.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Agency",
+       "text": "© Your Agency. All rights reserved.",
+       "links": [
+        {
+         "label": "Home",
+         "href": "page:home"
+        },
+        {
+         "label": "Services",
+         "href": "page:services"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "corner-shop",
+  "name": "Corner Shop",
+  "category": "Shop",
+  "description": "A product catalogue for a small shop. Customers browse here and order by message.",
+  "business_type": "ecommerce",
+  "tags": [
+   "shop",
+   "products",
+   "catalogue"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "This is a catalogue, not a checkout: there is no cart or online payment. Customers contact you to order.",
+   "Add your real products, prices and delivery information."
+  ],
+  "theme": {
+   "primary": "#0f766e",
+   "background": "#ffffff",
+   "text": "#1e293b",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Shop",
+       "links": [
+        {
+         "label": "Products",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Why us",
+         "href": "#features"
+        },
+        {
+         "label": "Questions",
+         "href": "#faq"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Order by message",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Everyday things, chosen with care",
+       "subheading": "Browse our range and message us to order. Replace this with what you sell.",
+       "cta_primary": {
+        "label": "Browse products",
+        "href": "#product-gallery"
+       },
+       "cta_secondary": {
+        "label": "How to order",
+        "href": "#faq"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "product-gallery",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "product_gallery",
+      "content": {
+       "heading": "Our products",
+       "subheading": "Add your own products, prices and pictures.",
+       "items": [
+        {
+         "name": "Product 1",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 2",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 3",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 4",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 5",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 6",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 7",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        },
+        {
+         "name": "Product 8",
+         "description": "A short description.",
+         "price": "",
+         "image_url": null
+        }
+       ]
+      }
+     },
+     {
+      "id": "features",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Why shop with us",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Quality checked",
+         "text": "Every item is inspected.",
+         "icon": "award"
+        },
+        {
+         "title": "Delivery",
+         "text": "Add your delivery areas.",
+         "icon": "truck"
+        },
+        {
+         "title": "Easy returns",
+         "text": "Add your returns policy.",
+         "icon": "shield"
+        },
+        {
+         "title": "Friendly help",
+         "text": "Real people answer your questions.",
+         "icon": "heart"
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Ordering questions",
+       "items": [
+        {
+         "question": "How do I order?",
+         "answer": "Explain the steps, for example: message us on WhatsApp with the product name."
+        },
+        {
+         "question": "How can I pay?",
+         "answer": "List the payment methods you accept."
+        },
+        {
+         "question": "How long does delivery take?",
+         "answer": "Add your delivery times."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Order or ask a question",
+       "text": "We usually reply quickly.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Shop",
+       "text": "© Your Shop. All rights reserved.",
+       "links": [
+        {
+         "label": "Products",
+         "href": "#product-gallery"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "care-clinic",
+  "name": "Care Clinic",
+  "category": "Services",
+  "description": "A calm, trustworthy site for a clinic, salon or local service business.",
+  "business_type": "business",
+  "tags": [
+   "clinic",
+   "health",
+   "local service"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Only state qualifications, treatments and results that are true and that you are allowed to advertise.",
+   "Add your real opening hours and booking steps.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#0e7490",
+   "background": "#f8fafc",
+   "text": "#0f172a",
+   "font": "sans"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Clinic",
+       "links": [
+        {
+         "label": "Services",
+         "href": "#services"
+        },
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Questions",
+         "href": "#faq"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Book a visit",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Friendly, professional care close to home",
+       "subheading": "Describe who you help and how. Keep it simple and honest.",
+       "cta_primary": {
+        "label": "Book a visit",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "Our services",
+        "href": "#services"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "c",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "What to expect",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Clear advice",
+         "text": "We explain things plainly.",
+         "icon": "shield"
+        },
+        {
+         "title": "On time",
+         "text": "We respect your time.",
+         "icon": "clock"
+        },
+        {
+         "title": "Caring team",
+         "text": "A warm welcome every visit.",
+         "icon": "heart"
+        },
+        {
+         "title": "Clean space",
+         "text": "A comfortable, tidy clinic.",
+         "icon": "sparkles"
+        }
+       ]
+      }
+     },
+     {
+      "id": "services",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "Our services",
+       "subheading": "Add the services you really offer.",
+       "items": [
+        {
+         "title": "Consultation",
+         "text": "A first visit to talk through your needs.",
+         "price": ""
+        },
+        {
+         "title": "Treatment",
+         "text": "Describe a treatment you provide.",
+         "price": ""
+        },
+        {
+         "title": "Follow-up",
+         "text": "Check-ins to see how you are doing.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "About the clinic",
+       "body": "Introduce your team, their experience and your approach to care.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Common questions",
+       "items": [
+        {
+         "question": "Do I need an appointment?",
+         "answer": "Explain your booking policy."
+        },
+        {
+         "question": "What should I bring?",
+         "answer": "List anything patients should bring."
+        },
+        {
+         "question": "Where are you located?",
+         "answer": "Add directions and parking information."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Book an appointment",
+       "text": "Call, message or visit during opening hours.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Clinic",
+       "text": "© Your Clinic. All rights reserved.",
+       "links": [
+        {
+         "label": "Services",
+         "href": "#services"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "learn-hub",
+  "name": "Learn Hub",
+  "category": "Education",
+  "description": "A landing page for a course, tutor, academy or workshop series.",
+  "business_type": "education",
+  "tags": [
+   "course",
+   "tutor",
+   "academy",
+   "education"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own fees and dates.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#7c3aed",
+   "background": "#ffffff",
+   "text": "#1e1b4b",
+   "font": "rounded"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Academy",
+       "links": [
+        {
+         "label": "Learn",
+         "href": "#features"
+        },
+        {
+         "label": "Plans",
+         "href": "#pricing"
+        },
+        {
+         "label": "Questions",
+         "href": "#faq"
+        },
+        {
+         "label": "Enrol",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Enrol now",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "lg",
+       "align": "center"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Learn a skill that opens doors",
+       "subheading": "Practical lessons, friendly teachers and clear progress. Describe your course here.",
+       "cta_primary": {
+        "label": "Enrol now",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "See the plans",
+        "href": "#pricing"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "features",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "What you will get",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Clear lessons",
+         "text": "Step-by-step, no jargon.",
+         "icon": "star"
+        },
+        {
+         "title": "Real practice",
+         "text": "Projects you can show others.",
+         "icon": "zap"
+        },
+        {
+         "title": "Helpful teachers",
+         "text": "Ask questions any time.",
+         "icon": "users"
+        },
+        {
+         "title": "Certificate",
+         "text": "Only if you really offer one.",
+         "icon": "award"
+        },
+        {
+         "title": "Flexible pace",
+         "text": "Learn when it suits you.",
+         "icon": "clock"
+        },
+        {
+         "title": "Small groups",
+         "text": "Personal attention.",
+         "icon": "heart"
+        }
+       ]
+      }
+     },
+     {
+      "id": "about",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Who teaches you",
+       "body": "Introduce your teachers, their experience and teaching style.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "pricing",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "pricing",
+      "content": {
+       "heading": "Choose how to learn",
+       "subheading": "Add your fees when you are ready.",
+       "plans": [
+        {
+         "name": "Short course",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Ask about this",
+         "cta_href": "#contact",
+         "highlighted": false
+        },
+        {
+         "name": "Full programme",
+         "price": "Contact us",
+         "period": "",
+         "features": [
+          "Describe what is included"
+         ],
+         "cta_label": "Ask about this",
+         "cta_href": "#contact",
+         "highlighted": true
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Questions students ask",
+       "items": [
+        {
+         "question": "Who is this for?",
+         "answer": "Describe your ideal student."
+        },
+        {
+         "question": "When do classes start?",
+         "answer": "Add your dates."
+        },
+        {
+         "question": "Can I try a lesson first?",
+         "answer": "Say whether you offer a trial."
+        }
+       ]
+      }
+     },
+     {
+      "id": "cta",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "center"
+      },
+      "type": "cta",
+      "content": {
+       "heading": "Start learning this month",
+       "text": "Places are limited. Replace with your own message.",
+       "button": {
+        "label": "Reserve a place",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Enrol or ask a question",
+       "text": "We will get back to you soon.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Academy",
+       "text": "© Your Academy. All rights reserved.",
+       "links": [
+        {
+         "label": "Learn",
+         "href": "#features"
+        },
+        {
+         "label": "Enrol",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "solo-consultant",
+  "name": "Solo Consultant",
+  "category": "Services",
+  "description": "A simple personal-brand page for a coach, consultant or freelancer.",
+  "business_type": "personal",
+  "tags": [
+   "consultant",
+   "coach",
+   "personal brand",
+   "freelancer"
+  ],
+  "notes": [
+   "All names, text and numbers are samples. Replace every one with your own details before publishing.",
+   "Add your real email, phone, WhatsApp number and address in the Contact section.",
+   "Pricing shows 'Contact us' until you enter your own rates.",
+   "Testimonials are placeholders. Only publish real quotes from customers who agreed to be quoted."
+  ],
+  "theme": {
+   "primary": "#1d4ed8",
+   "background": "#ffffff",
+   "text": "#0f172a",
+   "font": "serif"
+  },
+  "pages": [
+   {
+    "title": "Home",
+    "slug": "home",
+    "sections": [
+     {
+      "id": "navbar",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "navbar",
+      "content": {
+       "brand": "Your Name",
+       "links": [
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Services",
+         "href": "#services"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ],
+       "cta": {
+        "label": "Book a call",
+        "href": "#contact"
+       }
+      }
+     },
+     {
+      "id": "hero",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "hero",
+      "content": {
+       "heading": "Straight advice to help you move forward",
+       "subheading": "One sentence on who you help and the result you help them reach.",
+       "cta_primary": {
+        "label": "Book a call",
+        "href": "#contact"
+       },
+       "cta_secondary": {
+        "label": "How I help",
+        "href": "#services"
+       },
+       "image_url": null
+      }
+     },
+     {
+      "id": "about",
+      "variant": "a",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "about",
+      "content": {
+       "heading": "Hello, I'm Your Name",
+       "body": "Share your story in a few honest paragraphs: your background, your approach and the people you enjoy helping.",
+       "image_url": null
+      }
+     },
+     {
+      "id": "services",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "services",
+      "content": {
+       "heading": "How I can help",
+       "subheading": "",
+       "items": [
+        {
+         "title": "One-to-one session",
+         "text": "A focused conversation about your situation.",
+         "price": ""
+        },
+        {
+         "title": "Monthly support",
+         "text": "Regular check-ins and feedback.",
+         "price": ""
+        },
+        {
+         "title": "Workshop",
+         "text": "For teams and groups.",
+         "price": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "features",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "features",
+      "content": {
+       "heading": "Working with me",
+       "subheading": "",
+       "items": [
+        {
+         "title": "Practical",
+         "text": "Advice you can act on today.",
+         "icon": "zap"
+        },
+        {
+         "title": "Confidential",
+         "text": "Your details stay private.",
+         "icon": "shield"
+        }
+       ]
+      }
+     },
+     {
+      "id": "faq",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "faq",
+      "content": {
+       "heading": "Before you book",
+       "items": [
+        {
+         "question": "How does a first call work?",
+         "answer": "Explain what happens and how long it lasts."
+        },
+        {
+         "question": "How much does it cost?",
+         "answer": "Add your rates or say you quote per project."
+        }
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "contact",
+      "content": {
+       "heading": "Get in touch",
+       "text": "Send a message and I will reply as soon as I can.",
+       "email": "",
+       "phone": "",
+       "address": "",
+       "whatsapp": ""
+      }
+     },
+     {
+      "id": "footer",
+      "variant": "b",
+      "style": {
+       "background_color": null,
+       "text_color": null,
+       "padding_y": "md",
+       "align": "left"
+      },
+      "type": "footer",
+      "content": {
+       "brand": "Your Name",
+       "text": "© Your Name. All rights reserved.",
+       "links": [
+        {
+         "label": "About",
+         "href": "#about"
+        },
+        {
+         "label": "Contact",
+         "href": "#contact"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]
