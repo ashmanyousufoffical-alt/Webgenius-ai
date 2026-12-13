@@ -42,7 +42,8 @@ function staticSeo(siteUrl: string, googleVerification: string): Plugin {
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "VITE_");
-  const isStatic = env.VITE_STATIC === "true";
+  // `--mode static` is enough on its own (the hidden .env.static file may be missing after a web upload).
+  const isStatic = mode === "static" || env.VITE_STATIC === "true";
   const siteUrl = (env.VITE_SITE_URL || "").replace(/\/?$/, "/");
   return {
     base: isStatic ? env.VITE_BASE || "/" : "/",
